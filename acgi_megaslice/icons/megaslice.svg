@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="22.5778mm" height="22.5778mm"
+ viewBox="0 0 64 64"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>ACGI Mega Slice</title>
+<desc>Generated with Qt</desc>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="64" id="gradient1">
+    <stop offset="0" stop-color="#4180ff" stop-opacity="1" />
+    <stop offset="1" stop-color="#0b2270" stop-opacity="1" />
+</linearGradient>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="url(#gradient1)" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0,13.76 C0,6.16056 6.16056,0 13.76,0 L50.24,0 C57.8394,0 64,6.16056 64,13.76 L64,50.24 C64,57.8394 57.8394,64 50.24,64 L13.76,64 C6.16056,64 0,57.8394 0,50.24 L0,13.76 Z "/>
+</g>
+
+<g fill="none" stroke="#7ba6ff" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M0.5,13.76 C0.5,6.4367 6.4367,0.5 13.76,0.5 L50.24,0.5 C57.5633,0.5 63.5,6.4367 63.5,13.76 L63.5,50.24 C63.5,57.5633 57.5633,63.5 50.24,63.5 L13.76,63.5 C6.4367,63.5 0.5,57.5633 0.5,50.24 L0.5,13.76 Z "/>
+</g>
+
+<g fill="#909faf" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,23.5886 42.5573,29.6838 32,35.779 21.4427,29.6838 " />
+</g>
+
+<g fill="#b4c6da" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,41.8743 32,47.9695 32,35.779 42.5573,29.6838 " />
+</g>
+
+<g fill="#97a6b7" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,41.8743 32,47.9695 32,35.779 21.4427,29.6838 " />
+</g>
+
+<g fill="#ffd3de" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,3.84 42.5573,9.93524 32,16.0305 21.4427,9.93524 " />
+</g>
+
+<g fill="#ddb7c1" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,22.1257 32,28.221 32,16.0305 42.5573,9.93524 " />
+</g>
+
+<g fill="#ba9aa2" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,22.1257 32,28.221 32,16.0305 21.4427,9.93524 " />
+</g>
+
+<g fill="#8fa88c" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,29.6838 32,35.779 21.4427,41.8743 10.8855,35.779 " />
+</g>
+
+<g fill="#b2d0ae" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,47.9695 21.4427,54.0648 21.4427,41.8743 32,35.779 " />
+</g>
+
+<g fill="#95af92" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="10.8855,47.9695 21.4427,54.0648 21.4427,41.8743 10.8855,35.779 " />
+</g>
+
+<g fill="#b2a17b" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,29.6838 53.1145,35.779 42.5573,41.8743 32,35.779 " />
+</g>
+
+<g fill="#ddc899" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="53.1145,47.9695 42.5573,54.0648 42.5573,41.8743 53.1145,35.779 " />
+</g>
+
+<g fill="#baa780" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,47.9695 42.5573,54.0648 42.5573,41.8743 32,35.779 " />
+</g>
+
+<g fill="#ddd0fb" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,9.93524 32,16.0305 21.4427,22.1257 10.8855,16.0305 " />
+</g>
+
+<g fill="#c0b4da" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,28.221 21.4427,34.3162 21.4427,22.1257 32,16.0305 " />
+</g>
+
+<g fill="#a197b7" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="10.8855,28.221 21.4427,34.3162 21.4427,22.1257 10.8855,16.0305 " />
+</g>
+
+<g fill="#c6f0ea" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,9.93524 53.1145,16.0305 42.5573,22.1257 32,16.0305 " />
+</g>
+
+<g fill="#acd0cb" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="53.1145,28.221 42.5573,34.3162 42.5573,22.1257 53.1145,16.0305 " />
+</g>
+
+<g fill="#90afaa" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,28.221 42.5573,34.3162 42.5573,22.1257 32,16.0305 " />
+</g>
+
+<g fill="#b29785" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,35.779 42.5573,41.8743 32,47.9695 21.4427,41.8743 " />
+</g>
+
+<g fill="#ddbca6" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,54.0648 32,60.16 32,47.9695 42.5573,41.8743 " />
+</g>
+
+<g fill="#ba9e8b" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,54.0648 32,60.16 32,47.9695 21.4427,41.8743 " />
+</g>
+
+<g fill="#f2f6ff" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="32,16.0305 42.5573,22.1257 32,28.221 21.4427,22.1257 " />
+</g>
+
+<g fill="#d2d6dd" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="42.5573,34.3162 32,40.4114 32,28.221 42.5573,22.1257 " />
+</g>
+
+<g fill="#b0b3ba" fill-opacity="1" stroke="#0c0e12" stroke-opacity="0.745098" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="Segoe UI" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="21.4427,34.3162 32,40.4114 32,28.221 21.4427,22.1257 " />
+</g>
+</g>
+</svg>

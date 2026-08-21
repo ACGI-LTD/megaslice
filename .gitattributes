@@ -1,0 +1,6 @@
+# SketchUp reads either, but the packaged rbz is verified to be LF-only and a
+# clone on Windows would otherwise convert these on checkout.
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary

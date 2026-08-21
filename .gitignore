@@ -1,0 +1,11 @@
+# Build output
+*.rbz
+
+# Nothing from the paid application belongs in this repository.
+/megaslice/
+/dist/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
